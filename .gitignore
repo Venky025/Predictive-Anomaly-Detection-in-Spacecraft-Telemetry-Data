@@ -1,8 +1,7 @@
 
 # Datasets and processed data
 Data/
-Sprint 1/
-
+Sprint/
 # Python cache
 __pycache__/
 *.py[cod]
