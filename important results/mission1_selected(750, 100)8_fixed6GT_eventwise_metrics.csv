@@ -1,0 +1,2 @@
+Experiment,Channel,GroundTruth_Events,Predicted_Alarm_Episodes,TP_Events,FP_Events,FN_Events,Event_Precision,Event_Recall,FP_Time_Hours,Nominal_Time_Hours,Time_Correction,Corrected_Precision,Corrected_Eventwise_F0.5
+"8 channels (adds 64, 65) vs fixed 6-channel GT",union,25,30,21,9,4,0.7,0.84,76.03268917,60804.84047,0.998749562,0.699124693,0.723388399

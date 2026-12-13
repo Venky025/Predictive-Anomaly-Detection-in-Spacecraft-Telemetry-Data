@@ -1,0 +1,21 @@
+{
+  "channels": [
+    "channel_41",
+    "channel_42",
+    "channel_43",
+    "channel_44",
+    "channel_45",
+    "channel_46",
+    "channel_64",
+    "channel_65"
+  ],
+  "W_R": 750,
+  "W_Q": 100,
+  "STRIDE": 5,
+  "merge_gap_seconds": 0,
+  "total_prediction_windows": 9684594,
+  "positive_prediction_windows": 11328,
+  "per_channel_alarm_episodes": 73,
+  "system_candidate_events": 30,
+  "candidate_selection_uses_ground_truth": false
+}
